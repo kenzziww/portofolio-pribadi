@@ -1,118 +1,227 @@
-<header>
-        <h1>Portofolio Saya</h1>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <!-- NAVIGASI -->
+    <title>Portofolio Muhammad Kanzi Heriyanto</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS Eksternal -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1 class="logo">KENZI<span>.</span></h1>
+
         <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
+            <a href="#home">Beranda</a>
+            <a href="#about">Tentang Saya</a>
             <a href="#skill">Skill</a>
-            <a href="#contact">Contact</a>
+            <a href="#project">Proyek</a>
+            <a href="#contact">Kontak</a>
         </nav>
+
+        <button id="themeToggle" type="button">
+            ☀ Light Mode
+        </button>
     </header>
 
     <!-- KONTEN UTAMA -->
     <main>
 
-        <!-- HERO SECTION -->
-        <section id="home">
-            <h2>Halo, Saya [muhammad kanzi heriyanto]</h2>
+        <!-- HERO -->
+        <section id="home" class="hero">
 
-            <p>
-            mahasiswa pemula dalam dunia coding ooomagaa.
-            </p>
+            <div class="hero-text">
+                <p class="intro">HALO, SELAMAT DATANG!</p>
 
-            <img src="foto-profil buat html hitlab.jpg"
-                 alt="Foto Profil Saya"
-                 width="200">
+                <h2>
+                    I'M <span>MUHAMMAD KANZI</span>
+                </h2>
+
+                <h3>Mahasiswa & Calon Web Developer</h3>
+
+                <p>
+                    Mahasiswa pemula dalam dunia coding.
+                    Saya sedang belajar membangun website
+                    dan mengembangkan kemampuan programming.
+                </p>
+
+                <a href="#about" class="btn">
+                    Tentang Saya
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="foto-profil buat html hitlab.jpg"
+                     alt="Foto Profil Muhammad Kanzi Heriyanto">
+            </div>
+
         </section>
 
-        <!-- ABOUT SECTION -->
-        <section id="about">
-            <h2>Tentang Saya</h2>
+        <!-- ABOUT -->
+        <section id="about" class="section">
 
-            <p>
-                Halo! Nama saya [muhammad kanzi heriyanto].
-                i love u buat yang baca
-            saya ingin terus belajar mencintainya sebagai mana digidaw icikiwir cihuyy
-             
-.</p>
+            <h2 class="section-title">TENTANG <span>SAYA</span></h2>
+
+            <div class="about-box">
+                <p>
+                    Halo! Nama saya Muhammad Kanzi Heriyanto.
+                    Saya merupakan mahasiswa yang sedang mempelajari
+                    dunia teknologi dan pemrograman.
+
+                    Saya ingin terus belajar mencintainya
+                    sebagaimana digidaw icikiwir cihuyy.
+                </p>
+            </div>
+
         </section>
 
-        <!-- SKILL SECTION -->
-        <section id="skill">
-            <h2>Keterampilan Saya</h2>
+        <!-- SKILL -->
+        <section id="skill" class="section">
 
-            <table border="1">
+            <h2 class="section-title">MY <span>SKILLS</span></h2>
 
-                <thead>
-                    <tr>
-                        <th>No</th>
-                        <th>Nama Skill</th>
-                        <th>Tingkat Kemahiran</th>
-                    </tr>
-                </thead>
+            <div class="table-container">
 
-                <tbody>
-                    <tr>
-                        <td>1</td>
-                        <td>HTML</td>
-                        <td>none</td>
-                    </tr>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Skill</th>
+                            <th>Tingkat Kemahiran</th>
+                        </tr>
+                    </thead>
 
-                    <tr>
-                        <td>2</td>
-                        <td>CSS</td>
-                        <td>none</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>HTML</td>
+                            <td>None</td>
+                        </tr>
 
-                    <tr>
-                        <td>3</td>
-                        <td>loving her</td>
-                        <td>pro hacker god</td>
-                    </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>CSS</td>
+                            <td>None</td>
+                        </tr>
 
-                </tbody>
+                        <tr>
+                            <td>3</td>
+                            <td>Loving Her</td>
+                            <td>Pro Hacker God</td>
+                        </tr>
+                    </tbody>
+                </table>
 
-            </table>
-        </section><!-- CONTACT SECTION -->
-        <section id="contact">
-            <h2>Hubungi Saya</h2>
+            </div>
 
-            <form>
+        </section>
 
-                <label for="nama">Nama:</label>
-                <br>
-                <input type="text"
-                       id="nama"
-                       name="nama"
-                       placeholder="Masukkan nama Anda"
-                       required>
+        <!-- PROJECT -->
+        <section id="project" class="section">
 
-                <br><br>
+            <h2 class="section-title">MY <span>PROJECTS</span></h2>
 
-                <label for="email">Email:</label>
-                <br>
-                <input type="email"
-                       id="email"
-                       name="email"
-                       placeholder="Masukkan email Anda"
-                       required>
+            <div class="project-container">
 
-                <br><br>
+                <div class="project-card">
+                    <h3>Portofolio Pribadi</h3>
 
-                <label for="pesan">Pesan:</label>
-                <br>
-                <textarea id="pesan"
-                          name="pesan"
-                          rows="5"
-                          placeholder="Tuliskan pesan Anda"
-                          required></textarea>
+                    <p>
+                        Website portofolio pribadi menggunakan
+                        HTML sebagai struktur halaman.
+                    </p>
 
-                <br><br>
+                    <a href="#home" class="project-btn">
+                        Lihat Proyek
+                    </a>
+                </div>
 
-                <button type="submit">Kirim Pesan</button>
+                <div class="project-card">
+                    <h3>Website Sederhana</h3>
 
-            </form>
+                    <p>
+                        Proyek latihan membuat halaman website
+                        dengan HTML dan CSS.
+                    </p>
+
+                    <a href="#about" class="project-btn">
+                        Lihat Proyek
+                    </a>
+                </div>
+
+                <div class="project-card">
+                    <h3>Form Kontak</h3>
+
+                    <p>
+                        Formulir kontak interaktif menggunakan
+                        HTML dan JavaScript.
+                    </p>
+
+                    <a href="#contact" class="project-btn">
+                        Lihat Proyek
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACT -->
+        <section id="contact" class="section">
+
+            <h2 class="section-title">HUBUNGI <span>SAYA</span></h2>
+
+            <div class="contact-box">
+
+                <form id="contactForm">
+
+                    <label for="nama">Nama</label>
+
+                    <input type="text"
+                           id="nama"
+                           name="nama"
+                           placeholder="Masukkan nama Anda"
+                           required>
+
+                    <label for="email">Email</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Masukkan email Anda"
+                           required>
+
+                    <label for="pesan">Pesan</label>
+
+                    <textarea id="pesan"
+                              name="pesan"
+                              rows="5"
+                              placeholder="Tuliskan pesan Anda"
+                              required></textarea>
+
+                    <button type="submit" class="btn">
+                        KIRIM PESAN
+                    </button>
+
+                    <!-- Pesan JavaScript -->
+                    <p id="formMessage" aria-live="polite"></p>
+
+                </form>
+
+            </div>
+
         </section>
 
     </main>
@@ -120,10 +229,13 @@
     <!-- FOOTER -->
     <footer>
         <p>
-            &copy; 2026 [kenzi].
+            &copy; 2026 Muhammad Kanzi Heriyanto.
             All Rights Reserved.
         </p>
     </footer>
+
+    <!-- JAVASCRIPT EKSTERNAL -->
+    <script src="script.js"></script>
 
 </body>
 </html>
