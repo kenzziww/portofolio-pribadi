@@ -1,0 +1,263 @@
+/* =========================
+   COLOR PALETTE
+========================= */
+:root {
+    --bg-color: #EAE8E1;
+    --text-color: #171717;
+    --accent-color: #D91F1F;
+    --border-color: #BDBBB4;
+}
+
+/* =========================
+   RESET
+========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid var(--border-color);
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* =========================
+   MAIN
+========================= */
+main {
+    width: 84%;
+    margin: auto;
+}
+
+/* =========================
+   SECTION
+========================= */
+section {
+    padding: 65px 30px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+section h2 {
+    font-size: 38px;
+    font-weight: 900;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+section p {
+    font-size: 15px;
+    max-width: 600px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   HOME
+========================= */
+#home {
+    min-height: 450px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#home h2 {
+    font-size: clamp(45px, 8vw, 85px);
+    max-width: 750px;
+    letter-spacing: -3px;
+}
+
+#home p {
+    font-size: 17px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+#home img {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 20px;
+    border: 4px solid var(--text-color);
+}
+
+/* =========================
+   ABOUT
+========================= */
+#about {
+    background-color: var(--bg-color);
+}
+
+#about p {
+    font-size: 16px;
+    max-width: 650px;
+}
+
+/* =========================
+   SKILL
+========================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 25px;
+    text-align: left;
+}
+
+th, td {
+    padding: 15px;
+    border: 1px solid var(--border-color);
+}
+
+th {
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    text-transform: uppercase;
+    font-size: 13px;
+}
+
+td {
+    font-size: 14px;
+}
+
+tr:hover {
+    background-color: #DDDAD2;
+}
+
+/* =========================
+   CONTACT
+========================= */
+form {
+    max-width: 550px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    background-color: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-color);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+input:focus, textarea:focus {
+    border-color: var(--accent-color);
+}
+
+button {
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    font-weight: bold;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: var(--text-color);
+}
+
+/* =========================
+   FOOTER
+========================= */
+footer {
+    padding: 25px 8%;
+    background-color: var(--text-color);
+    color: var(--bg-color);
+    text-align: center;
+    font-size: 13px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+    section h2 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 45px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 9px;
+    }
+}
