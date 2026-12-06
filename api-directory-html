@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Direktori Pengguna API | Portofolio</title>
+  <!-- Jika portofolio utama sudah punya file CSS sendiri, kamu bisa muat juga di sini -->
+  <link rel="stylesheet" href="api-directory.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">Web API Integration</p>
+        <h1>Direktori Pengguna Publik</h1>
+        <p class="subtitle">Data diambil secara dinamis dari JSONPlaceholder API menggunakan <code>fetch()</code>.</p>
+      </div>
+      <!-- Tautan kembali ke halaman portofolio utama -->
+      <a href="index.html" class="back-link">&larr; Kembali ke Portofolio</a>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Tempat pesan status / error ("Maaf, data gagal dimuat") ditampilkan -->
+    <div id="status-message" class="status-message" role="status" aria-live="polite">
+      Memuat data...
+    </div>
+
+    <!-- Container kartu yang akan diisi secara dinamis lewat JavaScript -->
+    <section id="cards-container" class="cards-grid" aria-label="Daftar Kartu Data API"></section>
+  </main>
+
+  <footer class="page-footer">
+    <div class="container">
+      <p>Dibuat untuk tugas integrasi Web API &bull; Sumber data: JSONPlaceholder</p>
+    </div>
+  </footer>
+
+  <!-- Dihubungkan tepat sebelum tag penutup </body> -->
+  <script src="api-directory.js"></script>
+</body>
+</html>
